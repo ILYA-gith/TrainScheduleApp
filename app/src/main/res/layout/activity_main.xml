@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Поиск по станции и дате:"/>
+        <EditText android:id="@+id/editStation" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Станция (напр. Москва)"/>
+        <EditText android:id="@+id/editDateA" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Дата (ГГГГ-ММ-ДД)"/>
+        <Button android:id="@+id/btnA" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Найти поезда на станции" android:layout_marginBottom="16dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Маршрут конкретного рейса (ID):"/>
+        <EditText android:id="@+id/editRouteID" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="ID рейса (напр. 1)"/>
+        <Button android:id="@+id/btnB" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Показать маршрут" android:layout_marginBottom="16dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Рейсы поезда за период:"/>
+        <EditText android:id="@+id/editTrainNum" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Номер поезда (напр. 701А)"/>
+        <EditText android:id="@+id/editDateStart" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="С даты (ГГГГ-ММ-ДД)"/>
+        <EditText android:id="@+id/editDateEnd" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="По дату (ГГГГ-ММ-ДД)"/>
+        <Button android:id="@+id/btnC" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Найти все рейсы"/>
+
+        <ListView
+            android:id="@+id/listView"
+            android:layout_width="match_parent"
+            android:layout_height="400dp"
+            android:layout_marginTop="10dp"
+            android:background="#f0f0f0"/>
+    </LinearLayout>
+</ScrollView>
